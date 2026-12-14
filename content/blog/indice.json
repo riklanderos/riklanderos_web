@@ -1,5 +1,18 @@
 [
   {
+    "slug": "consultor-de-ia-para-empresas",
+    "titulo": "Consultor de IA para empresas: qué hace y cómo elegir uno",
+    "metaDescription": "Descubre qué hace un consultor de IA para empresas, cuánto cuesta y cómo distinguirlo de un vendedor de software antes de contratar.",
+    "categoria": "IA y automatización para negocios",
+    "publicado": "2026-12-14",
+    "actualizado": "2026-12-14",
+    "minutos": 6,
+    "portada": {
+      "src": "/blog/consultor-de-ia-para-empresas/portada.webp",
+      "alt": "Consultor de IA para empresas revisando el sistema del negocio antes de implementar tecnología"
+    }
+  },
+  {
     "slug": "liberar-30-horas-dueno-de-negocio-con-ia",
     "titulo": "Cómo liberar 30 horas del dueño de negocio con IA (guía 2026)",
     "metaDescription": "Descubre cómo liberar 30 horas del dueño de negocio con IA: las 6 fugas de tiempo, qué automatizar primero y un plan de 30 días para salir de la operación.",
