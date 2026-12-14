@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Inter_Tight, Instrument_Serif, JetBrains_Mono } from "next/font/google";
 import localFont from "next/font/local";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
@@ -9,20 +8,29 @@ import { SITE } from "@/lib/site";
 import { jsonLd } from "@/lib/jsonld";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const interTight = Inter_Tight({
-  subsets: ["latin"],
-  weight: ["600", "700", "800", "900"],
+// Las tipografías viven en app/fonts (licencia abierta, ver LEEME.txt): el sitio se construye sin pedirle nada a
+// Google Fonts. Antes se bajaban al construir y, cuando Google respondía distinto, la publicación fallaba.
+const inter = localFont({ src: "./fonts/Inter.woff2", weight: "100 900", variable: "--font-inter", display: "swap" });
+const interTight = localFont({
+  src: "./fonts/InterTight.woff2",
+  weight: "600 900",
   variable: "--font-inter-tight",
   display: "swap",
 });
-const jetbrains = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-jetbrains", display: "swap" });
-const instrument = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
+const jetbrains = localFont({
+  src: "./fonts/JetBrainsMono.woff2",
+  weight: "400 600",
+  variable: "--font-jetbrains",
+  display: "swap",
+});
+const instrument = localFont({
+  src: [
+    { path: "./fonts/InstrumentSerif.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/InstrumentSerif-Italic.woff2", weight: "400", style: "italic" },
+  ],
   variable: "--font-instrument",
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 // Native Brush: tipografía de acento del brandbook (solo mayúsculas, uso puntual).
 const brush = localFont({ src: "./fonts/NativeBrush.ttf", variable: "--font-brush", display: "swap" });
