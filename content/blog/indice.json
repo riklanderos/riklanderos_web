@@ -18,8 +18,12 @@
     "metaDescription": "Descubre cómo liberar 30 horas del dueño de negocio con IA: las 6 fugas de tiempo, qué automatizar primero y un plan de 30 días para salir de la operación.",
     "categoria": "IA y automatización para negocios",
     "publicado": "2026-10-28",
-    "actualizado": "2026-12-09",
-    "minutos": 7
+    "actualizado": "2026-12-14",
+    "minutos": 7,
+    "portada": {
+      "src": "/blog/liberar-30-horas-dueno-de-negocio-con-ia/portada.webp",
+      "alt": "RIK LANDEROS sentado relajado cortando cables que lo atan a la operación, metáfora de liberar 30 horas con IA"
+    }
   },
   {
     "slug": "por-que-tu-negocio-no-crece",
