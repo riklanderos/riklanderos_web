@@ -13,6 +13,19 @@
     }
   },
   {
+    "slug": "ia-para-empresas-ahorrar-tiempo",
+    "titulo": "IA para empresas: por qué ahorrar tiempo no te está sirviendo",
+    "metaDescription": "La IA ya ahorra horas en las empresas, pero casi nadie las reinvierte: por qué el tiempo ahorrado sin sistema no es retorno y cómo convertirlo.",
+    "categoria": "IA y automatización para negocios",
+    "publicado": "2026-12-15",
+    "actualizado": "2026-12-15",
+    "minutos": 7,
+    "portada": {
+      "src": "/blog/ia-para-empresas-ahorrar-tiempo/portada.webp",
+      "alt": "El tiempo que ahorra la IA se pierde si no se reasigna a algo que mueva el negocio"
+    }
+  },
+  {
     "slug": "consultor-de-ia-para-empresas",
     "titulo": "Consultor de IA para empresas: qué hace y cómo elegir uno",
     "metaDescription": "Descubre qué hace un consultor de IA para empresas, cuánto cuesta y cómo distinguirlo de un vendedor de software antes de contratar.",
