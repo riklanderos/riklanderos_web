@@ -1,5 +1,18 @@
 [
   {
+    "slug": "automatizar-mi-negocio",
+    "titulo": "Automatizar mi negocio: por qué el 82.5% lo quiere y no puede",
+    "metaDescription": "Por qué la mayoría de los negocios quiere automatizar y no puede: el orden correcto, qué automatizar primero y qué cuesta de verdad.",
+    "categoria": "IA y automatización para negocios",
+    "publicado": "2026-12-15",
+    "actualizado": "2026-12-15",
+    "minutos": 7,
+    "portada": {
+      "src": "/blog/automatizar-mi-negocio/portada.webp",
+      "alt": "Automatizar mi negocio: primero el proceso ordenado y después la tecnología, no al revés"
+    }
+  },
+  {
     "slug": "consultor-de-ia-para-empresas",
     "titulo": "Consultor de IA para empresas: qué hace y cómo elegir uno",
     "metaDescription": "Descubre qué hace un consultor de IA para empresas, cuánto cuesta y cómo distinguirlo de un vendedor de software antes de contratar.",
