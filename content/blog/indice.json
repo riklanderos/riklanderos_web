@@ -1,5 +1,18 @@
 [
   {
+    "slug": "agentes-de-ia-para-empresas-que-pasa-cuando-se-equivocan",
+    "titulo": "Agentes de IA para empresas: qué pasa cuando se equivocan",
+    "metaDescription": "Qué pasa cuando un agente de IA se equivoca en tu empresa: escalamiento, datos, cuenta y quién responde. El hueco que nadie cubre.",
+    "categoria": "IA y automatización para negocios",
+    "publicado": "2026-12-17",
+    "actualizado": "2026-12-17",
+    "minutos": 7,
+    "portada": {
+      "src": "/blog/agentes-de-ia-para-empresas-que-pasa-cuando-se-equivocan/portada.webp",
+      "alt": "Agentes de IA para empresas: cuando el agente se equivoca, la conversación pasa a una persona"
+    }
+  },
+  {
     "slug": "automatizar-mi-negocio",
     "titulo": "Automatizar mi negocio: por qué el 82.5% lo quiere y no puede",
     "metaDescription": "Por qué la mayoría de los negocios quiere automatizar y no puede: el orden correcto, qué automatizar primero y qué cuesta de verdad.",
