@@ -1,5 +1,18 @@
 [
   {
+    "slug": "tiempo-de-respuesta-al-cliente",
+    "titulo": "Tiempo de respuesta al cliente: contestas tarde y pierdes ventas",
+    "metaDescription": "Cuánto te cuesta contestar tarde a un cliente y cómo bajar el tiempo de respuesta al cliente sin contratar a más gente ni comprar más software.",
+    "categoria": "IA y automatización para negocios",
+    "publicado": "2026-12-18",
+    "actualizado": "2026-12-18",
+    "minutos": 8,
+    "portada": {
+      "src": "/blog/tiempo-de-respuesta-al-cliente/portada.webp",
+      "alt": "Tiempo de respuesta al cliente: cada hora de retraso es un cliente que se fue con otro"
+    }
+  },
+  {
     "slug": "agentes-de-ia-para-empresas-que-pasa-cuando-se-equivocan",
     "titulo": "Agentes de IA para empresas: qué pasa cuando se equivocan",
     "metaDescription": "Qué pasa cuando un agente de IA se equivoca en tu empresa: escalamiento, datos, cuenta y quién responde. El hueco que nadie cubre.",
