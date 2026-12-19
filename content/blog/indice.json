@@ -1,5 +1,18 @@
 [
   {
+    "slug": "automatizacion-con-ia-tu-equipo-cambia-de-trabajo",
+    "titulo": "Automatización con IA: tu equipo cambia de trabajo, no lo pierde",
+    "metaDescription": "Descubre por qué tu equipo boicotea la automatización con IA y cómo reasignar tareas sin despedir a nadie. Qué se va, qué no y en qué orden hacerlo.",
+    "categoria": "IA y automatización para negocios",
+    "publicado": "2026-12-19",
+    "actualizado": "2026-12-19",
+    "minutos": 8,
+    "portada": {
+      "src": "/blog/automatizacion-con-ia-tu-equipo-cambia-de-trabajo/portada.webp",
+      "alt": "Automatización con IA: tu equipo no pierde el trabajo, cambia de trabajo"
+    }
+  },
+  {
     "slug": "tiempo-de-respuesta-al-cliente",
     "titulo": "Tiempo de respuesta al cliente: contestas tarde y pierdes ventas",
     "metaDescription": "Cuánto te cuesta contestar tarde a un cliente y cómo bajar el tiempo de respuesta al cliente sin contratar a más gente ni comprar más software.",
