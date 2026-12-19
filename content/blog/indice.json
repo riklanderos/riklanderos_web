@@ -1,5 +1,18 @@
 [
   {
+    "slug": "ia-agentica-por-que-se-cancelan-los-proyectos",
+    "titulo": "IA agéntica: por qué 4 de cada 10 proyectos se cancelan",
+    "metaDescription": "Cuatro de cada diez proyectos de IA agéntica se cancelan antes de 2027. Descubre qué proceso falta en tu negocio y cómo evitar otro agente que no rinde.",
+    "categoria": "IA y automatización para negocios",
+    "publicado": "2026-12-19",
+    "actualizado": "2026-12-19",
+    "minutos": 7,
+    "portada": {
+      "src": "/blog/ia-agentica-por-que-se-cancelan-los-proyectos/portada.webp",
+      "alt": "Collage editorial de Rik Landeros sellando un proyecto de IA agéntica sin proceso detrás"
+    }
+  },
+  {
     "slug": "tiempo-de-respuesta-al-cliente",
     "titulo": "Tiempo de respuesta al cliente: contestas tarde y pierdes ventas",
     "metaDescription": "Cuánto te cuesta contestar tarde a un cliente y cómo bajar el tiempo de respuesta al cliente sin contratar a más gente ni comprar más software.",
