@@ -1,5 +1,18 @@
 [
   {
+    "slug": "nadie-encuentra-tu-negocio-en-chatgpt",
+    "titulo": "Cómo aparecer en ChatGPT: por qué nadie encuentra tu negocio",
+    "metaDescription": "Por qué tu negocio no aparece en las respuestas de IA y qué se hace esta semana para empezar a ser citado por ChatGPT y los buscadores con IA.",
+    "categoria": "IA y automatización para negocios",
+    "publicado": "2026-12-21",
+    "actualizado": "2026-12-21",
+    "minutos": 6,
+    "portada": {
+      "src": "/blog/nadie-encuentra-tu-negocio-en-chatgpt/portada.webp",
+      "alt": "Cómo aparecer en ChatGPT: la IA recomienda a otros porque nunca puede citarte"
+    }
+  },
+  {
     "slug": "cuanto-cuesta-implementar-ia-en-una-empresa",
     "titulo": "Cuánto cuesta implementar IA en una empresa: el costo oculto",
     "metaDescription": "De qué está hecho el precio de implementar IA, el costo oculto de ordenar datos y procesos, y cómo pedir un presupuesto que no se infle.",
