@@ -1,0 +1,100 @@
+{
+  "slug": "ia-agentica-por-que-se-cancelan-los-proyectos",
+  "titulo": "IA agéntica: por qué 4 de cada 10 proyectos se cancelan",
+  "metaDescription": "Cuatro de cada diez proyectos de IA agéntica se cancelan antes de 2027. Descubre qué proceso falta en tu negocio y cómo evitar otro agente que no rinde.",
+  "categoria": "IA y automatización para negocios",
+  "publicado": "2026-12-22",
+  "actualizado": "2026-12-22",
+  "minutos": 7,
+  "portada": {
+    "src": "/blog/ia-agentica-por-que-se-cancelan-los-proyectos/portada.webp",
+    "alt": "Collage editorial de Rik Landeros sellando un proyecto de IA agéntica sin proceso detrás"
+  },
+  "metaTitle": "IA agéntica: por qué se cancelan 4 de cada 10 proyectos",
+  "keyword": "ia agéntica",
+  "secundarias": [
+    "que es un agente de ia",
+    "proyectos de ia",
+    "implementacion de ia en empresas",
+    "como escalar mi negocio"
+  ],
+  "respuestaDirecta": "IA agéntica es la IA que no solo contesta: ejecuta tareas completas dentro de tu operación. Cuatro de cada diez proyectos de este tipo se cancelan antes de 2027, y la mayoría no cae por la tecnología, sino porque nadie definió qué proceso mejoraba, quién decidía cuando el agente dudaba y qué número se iba a mover.",
+  "markdown": "Seis y media de la tarde de un jueves. El proveedor abre la laptop, tu gerente de operaciones cruza los brazos y el agente contesta un WhatsApp en vivo: saluda, pregunta, califica y agenda. Todos asientan. Se firma.\n\nTres meses después el agente sigue contestando bien y las citas no llegan. No falló el agente. Falló que nadie revisó qué pasaba después de agendar: quién confirmaba, quién recordaba la cita, quién llamaba al que no llegó.\n\n## En este artículo\n- Qué significa la IA agéntica, en una frase\n- Por qué se cancelan 4 de cada 10 proyectos de IA agéntica\n- Las cuatro preguntas antes de contratar IA agéntica\n- Agente suelto contra agente con proceso detrás\n- Cómo saber si tu proyecto de IA agéntica va a aguantar\n- Cuándo la IA agéntica no te conviene\n- Lo que no se mide, se cancela\n\n## Qué significa la IA agéntica, en una frase\n\nUn chatbot contesta. Un agente ejecuta: recibe el mensaje, decide qué hacer, consulta tu agenda, avisa a la persona correcta y cierra el ciclo. Si alguna vez te preguntaste qué es un agente de IA, esa es la respuesta sin adornos. La diferencia no es que hable mejor, es que decide dentro de un rango y sigue hasta terminar la tarea.\n\nPara ti eso significa algo muy concreto: el agente va a tocar partes de la operación que hoy dependen de una persona. Si esas partes no tienen reglas escritas, el agente no las inventa bien. Las inventa rápido, que es peor.\n\nY ahí empieza el problema real, porque el dueño firma mirando la conversación y no la operación.\n\n## Por qué se cancelan 4 de cada 10 proyectos de IA agéntica\n\nGartner calcula que más de 40% de los proyectos de IA agéntica se cancelarán hacia finales de 2027, por costos crecientes, valor de negocio poco claro y controles de riesgo insuficientes ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027), junio 2025).\n\nEn México el patrón se repite: 66% de las empresas sigue en pruebas piloto sin escalar, y cerca de 95% de esas pruebas no falla por tecnología, sino porque el objetivo y el valor nunca estuvieron claros ([El Economista](https://www.eleconomista.com.mx/el-empresario/inteligencia-artificial-66-empresas-mexico-sigue-pruebas-piloto-20260723-824377.html), julio 2026).\n\nLos números cuadran con lo que veo en diagnósticos: 67% de las empresas del país tiene más pilotos de los que puede escalar de forma realista, y 41% canceló una iniciativa importante de IA en el último año ([Portal ERP](https://portalerp.com/mx/articulo/kyndryl-readiness-report-2026-mexico), noviembre 2026).\n\nLas causas se repiten tanto que ya las puedo anticipar antes de que el dueño abra la boca:\n\n- Nadie escribió qué proceso mejoraba el proyecto. Se compró la herramienta y después se buscó dónde usarla.\n- Nadie eligió el número que se iba a mover. Sin número no hay forma de saber si funcionó.\n- Nadie decidió quién responde cuando el agente duda. Y el agente siempre duda.\n\nNo tienes un problema de IA. Tienes un problema de proceso, y la IA solo lo hace visible más rápido.\n\n## Las cuatro preguntas antes de contratar IA agéntica\n\nAntes de firmar cualquier cosa, contesta esto por escrito. Si te falta una, no estás listo para contratar: estás listo para ordenar. La implementación de IA en empresas se decide en esta hoja, no en la demo.\n\n1. ¿Qué proceso exacto mejora? No \"atención al cliente\", sino la confirmación de citas de las 48 horas previas.\n2. ¿Qué número se mueve? Citas confirmadas por semana, cotizaciones contestadas en menos de una hora, tiempo de primera respuesta.\n3. ¿Quién decide cuando el agente duda? Un nombre, no un área.\n4. ¿Qué hace tu equipo con el tiempo que se libera? Si la respuesta es \"ya veremos\", el sistema se cae solo.\n\nUn ejemplo de clínica dental: el proceso no es contestar mensajes, es que el paciente llegue. Eso incluye confirmar, recordar, reagendar y avisar al doctor. El agente puede hacer las tres primeras; la cuarta necesita a alguien que sepa leer el día.\n\nUn ejemplo B2B industrial: el proceso no es responder la solicitud, es que la cotización se dé seguimiento hasta el cierre. Ahí el agente ayuda a no dejar morir la cotización, pero la negociación sigue siendo del vendedor.\n\n## Agente suelto contra agente con proceso detrás\n\nLa diferencia entre un proyecto que sobrevive y uno que se cancela no está en el agente, está en lo que hay alrededor.\n\n| Punto de comparación | Agente suelto | Agente con proceso detrás |\n| --- | --- | --- |\n| Qué mejora | La conversación | El resultado del proceso completo |\n| Qué se mide | Mensajes enviados | El número que le importa al dueño |\n| Cuando el agente duda | Contesta lo que puede | Escala a una persona con nombre |\n| Cuando algo falla | Se descubre semanas después | Se ve en la revisión semanal |\n| Qué hace el equipo | Apaga fuegos del agente | Trabaja las excepciones y el criterio |\n| Cuándo se apaga | Nunca se decide | Tiene criterio de salida y responsable |\n\nLéelo otra vez: en las dos columnas el agente es el mismo. Lo que cambia es el sistema que lo rodea. Es la misma lógica que aplico cuando reviso [por qué un agente de IA se equivoca](/blog/agentes-de-ia-para-empresas-que-pasa-cuando-se-equivocan): el error casi siempre está antes del agente.\n\n## Cómo saber si tu proyecto de IA agéntica va a aguantar\n\nHay tres señales que separan un proyecto sano de uno que se va a cancelar en el mes cuatro.\n\nLa primera: se prueba en un proceso con volumen y con dueño. Si nadie es responsable del proceso, nadie va a defender el resultado.\n\nLa segunda: existe una bandeja de revisión humana con nombre y horario. No para vigilar al agente, sino para resolver lo que el agente marcó como dudoso.\n\nLa tercera: hay un número que se revisa cada semana. No un reporte bonito, tres cifras en una hoja.\n\nY una advertencia que te ahorra dinero: de los miles de proveedores que hoy se anuncian como IA agéntica, Gartner estima que solo alrededor de 130 ofrecen capacidades agénticas reales; el resto es un chatbot o una automatización con nombre nuevo ([IT Pro](https://www.itpro.com/technology/artificial-intelligence/agentic-ai-tools-gartner-agent-washing), junio 2025). En la demo pide que el agente termine una tarea completa sin que alguien lo empuje.\n\n## Cuándo la IA agéntica no te conviene\n\nTe lo digo directo, porque vender lo que no sirve sale más caro que perder la venta.\n\nNo te conviene si el proceso no está escrito. Automatizar el desorden solo produce desorden más rápido.\n\nNo te conviene si no hay volumen. Un agente para doce mensajes al mes es un gasto de mantenimiento, no un sistema, y el [costo real de implementar IA](/blog/cuanto-cuesta-implementar-ia-en-una-empresa) casi nunca está en la licencia.\n\nNo te conviene si el dueño no va a soltar la decisión final. Si cada respuesta del agente pasa por tu visto bueno, no compraste un agente: compraste otra tarea.\n\nNo te conviene si el problema real es que no hay demanda. Eso no se arregla con tecnología, se arregla con dirección y tráfico.\n\n## Lo que no se mide, se cancela\n\nTodo proyecto de IA agéntica que se cancela tiene algo en común: nadie puede decir qué número mejoró.\n\nMide antes de conectar el agente. Tiempo de primera respuesta, citas confirmadas, cotizaciones con seguimiento, horas del equipo en tareas repetitivas. Los mismos números una semana después de encenderlo, y otra vez al mes.\n\nEn una clínica dental, el tiempo de respuesta pasó de minutos a segundos y las citas confirmadas subieron porque alguien estaba midiendo. Ese es el punto: no fue magia del agente, fue que alguien decidió qué número mirar cada semana.\n\nCuando el número se revisa cada lunes, la discusión deja de ser \"¿sí sirve la IA?\" y se vuelve \"¿qué ajustamos esta semana?\". Esa es la diferencia entre un piloto y una palanca real para escalar mi negocio.\n\nY si tu equipo siente que el agente le quitó el trabajo en vez de quitarle la carga, el sistema se boicotea solo, aunque el número esté bien ([tu equipo cambia de trabajo](/blog/automatizacion-con-ia-tu-equipo-cambia-de-trabajo)).\n\n## De operador a arquitecto\n\nLa decisión no es si contratas IA agéntica. Es si ordenas el proceso antes de comprarla.\n\nUn agente dentro de un proceso claro te devuelve el día. Un agente suelto te devuelve otra cosa que apagar.\n\nSi quieres revisar qué proceso de tu negocio está listo y cuál no, la Power Session es un diagnóstico 1:1 donde vemos tu operación completa y sales con las fugas y el plan. Si todavía no sabes si tiene sentido trabajar juntos, la Discovery Session es una llamada corta sin costo para verlo.\n\nEse es el orden: primero la verdad cruda, después el sistema. Y el software, al final, nunca al principio.",
+  "faqs": [
+    {
+      "p": "¿Qué es la IA agéntica y en qué se diferencia de un chatbot?",
+      "r": "Un chatbot responde mensajes. La IA agéntica recibe un objetivo, decide los pasos, consulta tus sistemas y ejecuta hasta cerrarlo: califica, agenda, avisa y da seguimiento. La diferencia práctica es que el agente toca tu operación, no solo la conversación. Por eso necesita reglas y un responsable antes de conectarlo a algo importante."
+    },
+    {
+      "p": "¿Por qué se cancelan los proyectos de IA agéntica?",
+      "r": "Por tres razones que se repiten: el proceso no estaba definido, nadie eligió un número que se moviera y nadie decidió quién responde cuando el agente duda. Gartner calcula que más de 40% de estos proyectos se cancelarán hacia finales de 2027 por costos, valor poco claro y controles débiles. Casi nunca es la tecnología."
+    },
+    {
+      "p": "¿Cómo sé si mi empresa está lista para IA agéntica?",
+      "r": "Si puedes escribir en una hoja qué proceso mejora, qué número se mueve, quién decide cuando el agente duda y qué hará el equipo con el tiempo libre, estás listo. Si alguna de las cuatro queda en blanco, primero se ordena eso. El software es la última pieza, no la primera."
+    },
+    {
+      "p": "¿Cuánto tarda en verse el resultado de un agente de IA?",
+      "r": "Depende del proceso, no del agente. Si el seguimiento comercial ya existe y solo está lento, se nota en semanas. Si hay que ordenar datos y definir criterios, tarda más. Lo honesto es medir el mismo número antes y después y revisarlo cada semana con alguien con nombre y apellido."
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027",
+      "editor": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+      "fecha": "2025-06-25"
+    },
+    {
+      "titulo": "Inteligencia Artificial: 66% de las empresas en México sigue en pruebas piloto",
+      "editor": "El Economista (estudio de Accenture, IPADE Business School y Empresas Globales)",
+      "url": "https://www.eleconomista.com.mx/el-empresario/inteligencia-artificial-66-empresas-mexico-sigue-pruebas-piloto-20260723-824377.html",
+      "fecha": "2026-07-23"
+    },
+    {
+      "titulo": "Empresas en México alcanzan el retorno con IA, aunque fallan en gobernanza y datos (Kyndryl Readiness Report 2026)",
+      "editor": "Portal ERP México",
+      "url": "https://portalerp.com/mx/articulo/kyndryl-readiness-report-2026-mexico",
+      "fecha": "2026-11-26"
+    },
+    {
+      "titulo": "\"Agent washing\" is here: most agentic AI tools are just repackaged RPA solutions and chatbots",
+      "editor": "IT Pro (análisis de Gartner)",
+      "url": "https://www.itpro.com/technology/artificial-intelligence/agentic-ai-tools-gartner-agent-washing",
+      "fecha": "2025-06-27"
+    },
+    {
+      "titulo": "Gartner prevé que el costo de cada flujo de IA agéntica crecerá más de cinco veces hasta 2028",
+      "editor": "Diario TI (previsión de Gartner)",
+      "url": "https://diarioti.com/gartner-preve-que-el-costo-de-cada-flujo-de-ia-agentica-crecera-mas-de-cinco-veces-hasta-2028/126338",
+      "fecha": "2026-08-19"
+    }
+  ],
+  "cta": "power-session",
+  "autor": "Rik Landeros",
+  "aprobadoPor": "Rik Landeros",
+  "imagenes": [
+    {
+      "src": "/blog/ia-agentica-por-que-se-cancelan-los-proyectos/portada.webp",
+      "alt": "Collage editorial de Rik Landeros sellando un proyecto de IA agéntica sin proceso detrás",
+      "ancho": 1536,
+      "alto": 864,
+      "tipo": "portada",
+      "cta": "power-session",
+      "frase": "Primero el proceso. Después el agente."
+    },
+    {
+      "src": "/blog/ia-agentica-por-que-se-cancelan-los-proyectos/proceso.webp",
+      "alt": "Collage de Rik Landeros mostrando el plano de un proceso mientras un agente espera apagado",
+      "ancho": 1088,
+      "alto": 1360,
+      "tipo": "figura",
+      "despuesDeH2": 5,
+      "cta": "power-session",
+      "frase": "El agente no arregla lo que no está escrito"
+    }
+  ],
+  "estudio": {
+    "articulo": "0e73cf43-6e70-4931-9f95-bc0c71b66072"
+  }
+}
