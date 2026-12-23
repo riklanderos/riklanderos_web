@@ -1,0 +1,100 @@
+{
+  "slug": "como-saber-si-la-ia-funciona-en-mi-negocio",
+  "titulo": "Cómo saber si la IA funciona en mi negocio: los cuatro números",
+  "metaDescription": "Descubre los cuatro números que te dicen si la IA de tu negocio está funcionando de verdad, y cómo tomar la línea base antes de instalar cualquier sistema.",
+  "categoria": "IA y automatización para negocios",
+  "publicado": "2026-12-23",
+  "actualizado": "2026-12-23",
+  "minutos": 7,
+  "portada": {
+    "src": "/blog/como-saber-si-la-ia-funciona-en-mi-negocio/portada.webp",
+    "alt": "Rik Landeros sostiene una hoja gigante con cuatro casillas rojas: los números para saber si la IA funciona"
+  },
+  "metaTitle": "Cómo saber si la IA funciona en tu negocio: 4 números",
+  "keyword": "cómo saber si la IA funciona en mi negocio",
+  "secundarias": [
+    "medir resultados de la IA",
+    "ROI de la IA",
+    "tiempo de primera respuesta",
+    "línea base de medición"
+  ],
+  "respuestaDirecta": "Cómo saber si la IA funciona en mi negocio: mira cuatro números contra tu punto de partida. Tiempo hasta la primera respuesta útil, conversaciones que terminan en cita o venta, horas que el dueño dejó de cargar y costo por resultado. Sin línea base no hay resultado, solo opinión. Si no se mueven en 90 días, el sistema no sirve.",
+  "markdown": "El proveedor abre su laptop en tu sala de juntas y te enseña un tablero con líneas verdes: mensajes contestados, tiempo de respuesta en segundos, conversaciones atendidas de madrugada. Todo sube. Y tú sigues contestando WhatsApp a las once de la noche con el celular en la mano.\n\nEl sistema funciona. La empresa no. Si alguna vez te has preguntado cómo saber si la IA funciona en mi negocio, la respuesta no está en ese tablero: está en cuatro números que caben en una hoja y que dependen de algo que casi nadie toma antes de empezar, la línea base de medición.\n\n## Primero la línea base: el número que casi nadie toma\n\nNo puedes saber si algo mejoró si nunca registraste cómo estaba antes. Antes de instalar cualquier sistema, toma 30 días de tu operación actual y anota cuatro cosas por cada persona que te escribe: canal por donde llegó, hora en que llegó, hora en que alguien le dio una respuesta útil y en qué terminó la conversación.\n\nAsí de simple. Una hoja de cálculo, la persona que contesta y treinta días de disciplina. Ese es el punto de partida contra el que vas a comparar todo lo demás. Sin él, cualquier resultado que te muestren después es una opinión bien maquetada.\n\nLo digo sin adorno: en los diagnósticos que hago cada semana, casi ningún dueño tiene ese número. Tiene la sensación de que \"ahora contestamos más rápido\" y ninguna prueba.\n\n## Cómo saber si la IA funciona en mi negocio: los cuatro números\n\n### 1. Tiempo de primera respuesta útil\n\nNo el acuse automático de \"recibimos tu mensaje\". La respuesta que resuelve la duda: precio, disponibilidad, si atiendes su zona, cuándo puedes verlo.\n\nY mídelo con mediana, no con promedio, porque un solo mensaje contestado tres días después te arruina el promedio y no te dice nada de tu operación real.\n\nAquí el dato incómodo: en un análisis de 3.919 leads de septiembre de 2026, la espera mediana hasta el primer intento de contacto fue de 13,1 horas y solo 1% recibió ese intento en cinco minutos ([Callero](https://www.callero.ai/es/estudios/tiempo-respuesta-leads)). Si tu sistema nuevo contesta en segundos pero nadie llama en 24 horas, no arreglaste el problema: lo escondiste.\n\n### 2. Conversaciones que terminan en cita o venta\n\nEs el número que importa. Cuántas de las conversaciones que entraron terminaron en algo concreto: una cita agendada, una cotización enviada, una venta.\n\nLa relación entre velocidad y cierre no es teoría. En la muestra B2B de Optifai, los leads respondidos en menos de cinco minutos registraron 32% de cierre frente a 12% cuando la respuesta pasó de 24 horas ([Marketmóvil](https://marketmovil.es/tiempo-respuesta-al-cliente-benchmark-2026/)). Si el sistema contesta el doble y agenda lo mismo, no mejoró nada: solo contestó más rápido para el mismo resultado.\n\n### 3. Horas del dueño que dejaron de cargar\n\nCuenta las horas a la semana que tú dejas de dedicar a cotizar, perseguir pagos, reenviar información o revisar si el equipo ya contestó. No es un número de vanidad: es el que decide si contratas un gerente de operaciones o no. Si el sistema no te devuelve horas, no te devolvió nada.\n\n### 4. Costo por resultado\n\nSuma la mensualidad de la herramienta más lo que pagaste de implementación y divídelo entre los resultados que sí se movieron. El número que sale tiene que ser menor que lo que te costaba hacerlo a mano.\n\nY aquí está el punto donde la mayoría se atora: medir resultados de la IA se volvió la parte más difícil del proyecto. 46% de las empresas en México reconoce que no tiene forma confiable de calcular el retorno de su IA, aunque ya la esté usando ([Expansión / AWS](https://expansion.mx/tecnologia/2026/08/18/empresas-usan-ia-pero-no-sabe-medir-ganancias-amazon)). Sin ese número no hay ROI de la IA, solo entusiasmo.\n\n## Actividad contra resultado: la tabla que separa las dos cosas\n\n| Lo que te reporta el proveedor | Lo que decide | Por qué |\n| --- | --- | --- |\n| Mensajes contestados | Conversaciones que terminan en cita | Contestar más no es vender más |\n| Tiempo de respuesta en segundos | Tiempo de primera respuesta útil | Un acuse rápido no resuelve la duda |\n| Precisión del modelo | Conversaciones que llegan a una persona | La precisión interna no paga la nómina |\n| Operación 24/7 | Horas del dueño fuera de la operación | Estar disponible no es estar libre |\n| Ahorro en tareas | Costo por resultado | Ahorrar tareas no siempre ahorra dinero |\n\nLa columna de la izquierda es actividad. La del centro es negocio. Nadie pierde un cliente porque el tablero no subió; se pierde porque la cita no se agendó.\n\n## Qué preguntar cuando te enseñan el tablero\n\nTres preguntas, en la misma junta, con las respuestas anotadas. ¿Cuál era el número antes de que entrara el sistema y quién lo documentó? ¿Contra qué se está comparando el resultado de hoy? ¿Qué pasa si el número no mejora el siguiente trimestre?\n\nEstas preguntas separan a quien mide de quien solo reporta. Según una encuesta de Gartner a 1,303 líderes funcionales publicada en septiembre de 2026, solo 22% de las organizaciones logró escalar IA en varias áreas, y las de bajo desempeño desconocían la tasa de retorno del 29% de sus iniciativas ([CTOPerú / Gartner](https://ctoperu.pe/articulo/45293/solo-22-de-las-organizaciones-ha-logrado-escalar-la-ia/)). No les falló la herramienta. Nadie decidió qué número tenía que moverse.\n\nY en México el patrón se repite con otro acento: 72% de las organizaciones dice que la IA ya le genera resultados relevantes, pero solo 15% se considera líder en IA, es decir, con la medición y el gobierno en orden ([KPMG](https://kpmg.com/mx/es/sala-de-prensa/comunicados-de-prensa/2026/04/cp-ocho-de-diez-organizaciones-en-mexico-invertiran-en-ia.html)). Mucho entusiasmo, poca evidencia.\n\n## Qué hacer si los números no se movieron en 90 días\n\nTres revisiones, en este orden.\n\nPrimero, revisa si el problema era de proceso. Si los leads se quedaban sin asignar antes del sistema, la IA los va a contestar más rápido y se van a seguir quedando sin asignar. Es el mismo patrón del que hablé en [por qué se cancelan cuatro de cada diez proyectos de IA](/blog/ia-agentica-por-que-se-cancelan-los-proyectos).\n\nSegundo, revisa si estabas midiendo la cosa equivocada. Bajar de tres horas a doce segundos no sirve de mucho si tu negocio vende por recomendación y no por formulario. Es lo que pasa cuando confundes [ahorrar tiempo con ganar dinero](/blog/ia-para-empresas-ahorrar-tiempo): el cronómetro mejora y la caja no.\n\nTercero, si el sistema sí funcionaba pero el equipo lo apagó por miedo o por costumbre, el problema no es técnico. Y no se arregla con más IA: se arregla con criterio y con alguien que explique para qué sirve.\n\n## Cuándo no vale la pena medir tan fino\n\nSi tienes una sola persona contestando un WhatsApp y vendes diez cosas al mes, un tablero de cuatro números es más trabajo que el problema. Ahí basta una hoja y una pregunta semanal: ¿cuántas conversaciones no alcanzamos a contestar a tiempo?\n\nLa medición seria se reserva para lo que compite por presupuesto: un sistema que quiere crecer, o uno que ya te está costando dinero cada mes. Antes de eso, la conversación honesta es sobre el costo real de ordenar datos y procesos, que es de lo que hablé en [cuánto cuesta de verdad implementar IA](/blog/cuanto-cuesta-implementar-ia-en-una-empresa).\n\n## De operador a arquitecto\n\nEl dueño que mide cuatro números deja de discutir con su proveedor sobre si la IA \"ya está funcionando\" y empieza a decidir con evidencia: esto se queda, esto se apaga, esto se escala.\n\nSi quieres montar esa medición sobre tu operación real y no sobre un tablero ajeno, empezamos por el diagnóstico. En la Power Session revisamos tus números actuales, marcamos las tres fugas más caras y te queda el plan a 90 días. Y si todavía no tienes claro qué vale la pena medir, la Discovery Session sirve justo para eso, sin costo.\n\nPorque el punto nunca fue tener IA. El punto es dejar de ser el cuello de botella de tu propia empresa.",
+  "faqs": [
+    {
+      "p": "¿Cómo sé si la IA que instalé en mi negocio está funcionando?",
+      "r": "Se ve en cuatro números comparados contra tu punto de partida: tiempo hasta la primera respuesta útil, conversaciones que terminan en cita o venta, horas que el dueño dejó de cargar y costo por resultado. Si esos números no se movieron en 90 días, el sistema no está funcionando, aunque el reporte diga otra cosa."
+    },
+    {
+      "p": "¿En cuánto tiempo se ve el resultado de un sistema de IA?",
+      "r": "Los primeros cambios aparecen entre 30 y 45 días, sobre todo en velocidad de respuesta y horas que libera el equipo. Los números comerciales, citas y cierres, tardan más porque dependen del ciclo de venta. Por eso la revisión seria se hace a los 30, 60 y 90 días, siempre contra la misma línea base."
+    },
+    {
+      "p": "¿Qué debo medir si apenas voy a empezar a usar IA?",
+      "r": "Antes de contratar nada, registra 30 días de tu operación actual: canal por el que llegan los clientes, hora de entrada, hora de la primera respuesta útil y en qué terminó cada conversación. Con esa hoja ya tienes línea base. Sin ella, cualquier resultado que te muestren después es una opinión."
+    },
+    {
+      "p": "¿Sirve de algo medir cuántos mensajes contesta el sistema?",
+      "r": "Sirve como termómetro de uso, no como prueba de resultado. Un sistema puede contestar cinco mil mensajes y no mover una sola cita. Esa cifra te dice si la gente lo está usando; los cuatro números de negocio te dicen si te está sirviendo. La actividad se reporta al equipo, el resultado se lleva a la decisión."
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Solo 22% de las organizaciones ha logrado escalar la IA",
+      "editor": "CTOPerú / Gartner",
+      "url": "https://ctoperu.pe/articulo/45293/solo-22-de-las-organizaciones-ha-logrado-escalar-la-ia/",
+      "fecha": "2026-09-02"
+    },
+    {
+      "titulo": "48% de las empresas en México usan IA, pero Amazon advierte que casi nadie sabe medir sus ganancias",
+      "editor": "Expansión / estudio de AWS",
+      "url": "https://expansion.mx/tecnologia/2026/08/18/empresas-usan-ia-pero-no-sabe-medir-ganancias-amazon",
+      "fecha": "2026-08-18"
+    },
+    {
+      "titulo": "Ocho de cada diez organizaciones en México invertirán en IA a pesar de la incertidumbre económica",
+      "editor": "KPMG México (Global AI Pulse)",
+      "url": "https://kpmg.com/mx/es/sala-de-prensa/comunicados-de-prensa/2026/04/cp-ocho-de-diez-organizaciones-en-mexico-invertiran-en-ia.html",
+      "fecha": "2026-04-14"
+    },
+    {
+      "titulo": "Tiempo de respuesta a leads: un diagnóstico de 3.919 registros",
+      "editor": "Callero",
+      "url": "https://www.callero.ai/es/estudios/tiempo-respuesta-leads",
+      "fecha": "2026-10-06"
+    },
+    {
+      "titulo": "Tiempo de respuesta al cliente: datos y benchmark 2026",
+      "editor": "Marketmóvil",
+      "url": "https://marketmovil.es/tiempo-respuesta-al-cliente-benchmark-2026/",
+      "fecha": "2026-09-27"
+    }
+  ],
+  "cta": "power-session",
+  "autor": "Rik Landeros",
+  "aprobadoPor": "Rik Landeros",
+  "imagenes": [
+    {
+      "src": "/blog/como-saber-si-la-ia-funciona-en-mi-negocio/portada.webp",
+      "alt": "Rik Landeros sostiene una hoja gigante con cuatro casillas rojas: los números para saber si la IA funciona",
+      "ancho": 1536,
+      "alto": 864,
+      "tipo": "portada",
+      "cta": "power-session",
+      "frase": "MEDIR O CREER"
+    },
+    {
+      "src": "/blog/como-saber-si-la-ia-funciona-en-mi-negocio/base.webp",
+      "alt": "Rik Landeros marca una línea roja en el piso: la base de 30 días antes de medir la IA",
+      "ancho": 1088,
+      "alto": 1360,
+      "tipo": "figura",
+      "despuesDeH2": 1,
+      "cta": "power-session",
+      "frase": "SIN BASE NO HAY PRUEBA"
+    }
+  ],
+  "estudio": {
+    "articulo": "1c4da88c-2fce-42b8-b5ee-a8a0d36ca2da"
+  }
+}
