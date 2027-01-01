@@ -1,0 +1,89 @@
+{
+  "slug": "contratar-ia-para-empresas-antes-de-firmar",
+  "titulo": "Contratar IA para empresas: lo que nadie te dice antes de firmar",
+  "metaDescription": "Define antes de firmar de quién son los datos, el código, la cuenta publicitaria y el CRM, y quién paga la licencia cuando el alcance cambia.",
+  "categoria": "Sistema y escalamiento",
+  "publicado": "2027-01-01",
+  "actualizado": "2027-01-01",
+  "minutos": 8,
+  "portada": {
+    "src": "/blog/contratar-ia-para-empresas-antes-de-firmar/portada.webp",
+    "alt": "Rik Landeros con un contrato gigante en rollo y candado rojo: lo que no queda por escrito no es tuyo."
+  },
+  "metaTitle": "Contratar IA para empresas: lo que nadie te dice",
+  "keyword": "contratar ia para empresas",
+  "secundarias": [
+    "propiedad de los datos",
+    "quién es dueño del código",
+    "cuenta publicitaria",
+    "proveedor de ia",
+    "contrato de implementación de ia"
+  ],
+  "respuestaDirecta": "Contratar IA para empresas no se decide por la demo: se decide por lo que queda a tu nombre cuando el proveedor se va. Define de quién son los datos, el código, la cuenta publicitaria y el CRM, y quién paga la licencia cuando el alcance cambia. Si no está por escrito, no compras un sistema: rentas dependencia.",
+  "markdown": "Hay una escena que se repite en casi todos los diagnósticos. El dueño firma con un proveedor porque la presentación se vio bien: el agente contestó en segundos, agendó una cita y dejó el resumen en el CRM. Seis meses después quiere cambiar de proveedor y descubre tres cosas incómodas: la cuenta publicitaria está a nombre de alguien más, el agente vive en una plataforma que no controla y su base de clientes no se puede exportar completa.\n\nEl problema no fue la tecnología. Fue que nadie preguntó qué quedaba a su nombre el día que la relación terminara.\n\nContratar IA para empresas se decide en la cláusula, no en la demo. Y la cláusula se escribe antes de firmar, cuando todavía se puede negociar. Lo que sigue son las cuatro preguntas que yo haría en la mesa, antes de que se hable de precio.\n\n## Contratar IA para empresas: lo que se decide antes de la demo\n\nAntes de ver ningún panel, necesitas saber qué quedará a tu nombre. No es una pregunta técnica: es la diferencia entre comprar un sistema y rentar una dependencia.\n\nYo lo veo así: si el día que terminas la relación tu operación se apaga, nunca fue tuya. Y eso se puede detectar en una sola junta, con cuatro preguntas.\n\n## De quién son los datos, las conversaciones y los prompts\n\nTus clientes, tus conversaciones de WhatsApp, tus precios, tus guiones de venta y las instrucciones con las que entrenaste al agente son tuyos. Suena obvio. Casi nunca está escrito.\n\nEl tamaño del hueco tiene número. En el [Benchmark Study 2026 de Cisco](https://www.cisco.com/c/dam/en_us/about/doing_business/trust-center/docs/cisco-privacy-benchmark-study-2026.pdf), 55% de las organizaciones ya exige cláusulas contractuales claras que definan propiedad de los datos, derechos de uso y responsabilidad al trabajar con proveedores de IA. Esa mitad lo puso por escrito. La otra mitad está confiando en la buena fe.\n\nEn México el dato es más crudo todavía: [9 de cada 10 contratos empresariales no tienen cláusulas específicas de IA](https://www.publimetro.com.mx/noticias/2026/03/05/empresas-usan-ia-pero-9-de-cada-10-contratos-no-las-protege/), según lo que reportó Publimetro en marzo de 2026. No hay una ley que obligue a tenerlas todavía. Eso no te protege: te deja sin excusa.\n\n### ¿Con mis datos entrenan a su modelo?\n\nEs la pregunta que casi nadie hace y la que más caro sale. Muchos proveedores incluyen en sus términos el derecho a usar la información del cliente para mejorar sus modelos. En la práctica eso significa que tus conversaciones con pacientes o clientes pueden terminar alimentando el sistema que después le venden a tu competencia.\n\nLa respuesta correcta es una sola frase por escrito: no se entrena ningún modelo, propio ni de terceros, con datos del cliente. Y si se entrena, se pide autorización por escrito, caso por caso.\n\n### Lo que sí debe decir la cláusula de datos\n\n- Los datos de entrada son tuyos y se te devuelven completos cuando lo pidas.\n- Los prompts, flujos y configuraciones del agente también son tuyos.\n- Al terminar el contrato hay borrado verificable, no un \"ya lo eliminamos\" por correo.\n- Si hay un incidente de seguridad, te avisan en un plazo definido, no cuando convenga.\n\nNada de eso es hostil. Un proveedor serio firma esa cláusula sin pestañear. El que se pone nervioso te acaba de dar la respuesta que necesitabas.\n\n## De quién es el código y qué pasa cuando el proveedor se va\n\nAquí está el dato que más me preocupa de todo el mercado. El [IBM Institute for Business Value encuestó a 1,000 ejecutivos](https://www.ibm.com/thought-leadership/institute-business-value/en-us/report/ai-sovereignty) y encontró que **71% considera difícil cambiar de proveedor o de modelo principal de IA**. No es que no quieran: es que ya no pueden.\n\nCuando cambiar cuesta más que aguantar, dejaste de ser cliente y te volviste rehén. Antes del detalle técnico, resuelve la pregunta que casi nadie pone en la mesa: quién es dueño del código y qué se lleva cada parte el día que la relación termina. Eso pasa por tres razones muy poco técnicas, y ninguna es de programadores.\n\n### El agente vive en la plataforma de otro\n\nSi el flujo, las credenciales y la memoria del agente solo existen dentro del panel del proveedor, no tienes un agente: tienes acceso a un agente. El día que se corta la mensualidad, se apaga.\n\nPide que la construcción quede en cuentas tuyas: el servidor de automatización, la llave de la API, la base de datos. Puedes pagarle a alguien para que lo opere. No deberías tener que pedir permiso para verlo.\n\n### El código no se entrega, pero la dependencia sí\n\nHay dos modelos legítimos. Uno: el proveedor construye sobre herramientas del mercado y te deja las cuentas y los flujos documentados. Otro: el proveedor desarrolla software propio y te licencia el uso.\n\nLos dos pueden funcionar. Lo que no funciona es no saber cuál de los dos firmaste. Si es licencia, pregunta qué pasa con tus datos y tus flujos si algún día no renuevas.\n\n### La salida debe estar escrita antes de la entrada\n\nUna prueba que toma diez minutos en la junta: pide que te expliquen, paso por paso, cómo se apaga el sistema y qué te llevas. Si la respuesta empieza con \"no te vas a ir\", no están describiendo un traspaso, están describiendo una retención.\n\n## De quién es la cuenta publicitaria, el CRM y el WhatsApp Business\n\nEsto no tiene que ver con IA y es donde más dueños he visto perder dinero. La cuenta de anuncios, el CRM, el número de WhatsApp Business y el dominio deben estar a nombre de la empresa, con el dueño como administrador y el proveedor como usuario invitado.\n\nParece un detalle administrativo. No lo es. Si la cuenta publicitaria está a nombre de un tercero, el historial de campañas, los activos y la verificación de la marca no son tuyos. Si el número de WhatsApp está dado de alta con el perfil de otra empresa, migrarlo puede costar semanas de conversaciones y la reputación del número.\n\nLa regla es simple: el proveedor entra como colaborador, nunca como propietario. Se puede revocar el acceso en un clic y el negocio sigue funcionando.\n\n| Pieza | Como se firma normal | Como debería decir |\n| --- | --- | --- |\n| Cuenta publicitaria | A nombre del proveedor, con acceso de administrador para ti | A nombre de tu empresa, proveedor como socio con acceso limitado |\n| CRM y base de datos | En el plan del proveedor, exportación \"a solicitud\" | En tu cuenta, exportación completa cuando quieras |\n| WhatsApp Business | Número verificado por el proveedor | Número y perfil verificado a nombre de tu empresa |\n| Automatizaciones | Viven en el panel del proveedor | Viven en cuentas tuyas, con documentación |\n| Datos de entrenamiento | \"Se pueden usar para mejorar el servicio\" | Prohibido entrenar con tus datos sin autorización escrita |\n| Fin del contrato | Se avisa y se apaga | Traspaso documentado y borrado verificable |\n\n## Quién paga la licencia y el consumo cuando el alcance cambia\n\nLa conversación del precio casi siempre es una sola: cuánto cuesta implementar. La que falta es la de después, y es la que decide si el sistema se sostiene.\n\nUn agente que atiende conversaciones tiene tres costos corriendo al mismo tiempo: la licencia de la plataforma, el consumo del modelo y el mantenimiento de quien lo ajusta. Cuando el volumen se duplica en temporada alta, el consumo sube. Cuando el negocio cambia de giro, los flujos se rehacen. Nada de eso es abuso: es cómo funciona.\n\nLo que debe quedar claro por escrito es quién paga cada cosa y con qué límite. Si el modelo se cobra por consumo, necesitas un tope mensual y una alerta. Si el mantenimiento tiene horas incluidas, necesitas saber cuántas y qué pasa cuando se acaban.\n\nHay una pregunta que separa a un proveedor de un socio: **¿qué pasa si el sistema no se usa y el consumo baja a cero?** La respuesta te dice si estás comprando infraestructura a tu nombre o una mensualidad que no depende de tu resultado.\n\n## Contratar IA para empresas con criterio: la prueba de la salida\n\nUn contrato de implementación de IA se juzga por dos anexos, no por la propuesta comercial. Casi nadie los pide, y son los que te salvan.\n\nEl primero es un inventario de lo que se va a construir, con la cuenta o plataforma donde va a vivir cada pieza. Si ese inventario no existe antes de empezar, no hay arquitectura: hay improvisación con factura.\n\nEl segundo es el plan de salida. Una hoja con qué se entrega, en qué formato, en cuánto tiempo y qué queda funcionando el día después. No es desconfianza. Es la misma razón por la que un contrato de renta dice cuándo se devuelve la casa.\n\nYo lo aplico al revés también: cuando diseño un sistema para un cliente, el traspaso está en el alcance desde el día uno. No porque el cliente se vaya a ir, sino porque un sistema que solo yo sé operar no es un sistema, es otra dependencia con mi nombre.\n\n## Cuándo no conviene firmar todavía\n\nHay un caso en el que ninguna cláusula te salva: cuando todavía no sabes qué proceso estás comprando.\n\nSi el criterio de venta vive solo en tu cabeza, si no hay una sola persona que sepa a quién se le contesta primero, si el CRM tiene tres versiones del mismo cliente, el mejor contrato del mercado te va a entregar velocidad sobre desorden. La IA no arregla eso. Solo lo hace más rápido.\n\nEn ese punto conviene una conversación de diagnóstico antes que una firma de implementación. No es vender menos: es no comprar dos veces.\n\n## De operador a arquitecto\n\nFirmar bien no es desconfiar de tu proveedor. Es decidir de antemano qué pasa el día que las cosas cambien, que es el único día en el que nadie quiere improvisar.\n\nSi ya vendes, tienes equipo y estás a punto de contratar implementación de IA, la conversación que vale no es cuánto cuesta el agente. Es qué queda a tu nombre cuando el agente ya esté trabajando sin ti. Eso lo revisamos en la [Power Session](/power-session): hora y media, mapa de fugas operativas y las tres decisiones que hay que tomar antes de firmar cualquier cosa. Y si todavía necesitas ver el panorama completo antes de invertir, la [Discovery Session](/discovery) de 30 minutos es sin costo.\n\nPara seguir leyendo: [cómo elegir el consultor de IA para empresas correcto](/blog/consultor-de-ia-para-empresas), [cuánto cuesta de verdad implementar IA](/blog/cuanto-cuesta-implementar-ia-en-una-empresa) y [por qué la IA no arregla tu proceso de ventas](/blog/ia-para-ventas-por-que-no-arregla-tu-proceso-de-ventas).",
+  "faqs": [
+    {
+      "p": "¿La cuenta publicitaria debe estar a mi nombre o al del proveedor?",
+      "r": "A tu nombre, siempre, con el proveedor como usuario invitado. Si la cuenta se abrió con el perfil de otra empresa, el historial de campañas, los activos y la verificación de la marca no son tuyos, y recuperarlos después cuesta tiempo y ventas. El proveedor entra como colaborador con permisos acotados, nunca como dueño de la cuenta."
+    },
+    {
+      "p": "¿Qué pasa con mis datos si termino el contrato con el proveedor de IA?",
+      "r": "Deben regresarse completos y borrarse con verificación. Eso incluye la base de clientes, las conversaciones, los prompts y la configuración del agente. Si el contrato no lo dice por escrito, no está garantizado. Pide la cláusula antes de firmar y confirma en qué formato y en cuánto tiempo te entregan todo."
+    },
+    {
+      "p": "¿Cómo sé si el agente depende del proveedor y no de mí?",
+      "r": "Haz la prueba de la salida: pide que te expliquen paso por paso cómo se apaga el sistema y qué te llevas. Si las automatizaciones, las credenciales y la base de datos viven solo en el panel del proveedor, no tienes un agente, tienes acceso a uno. La construcción debería quedar en cuentas de tu empresa."
+    },
+    {
+      "p": "¿Quién paga el consumo de IA cuando sube el volumen?",
+      "r": "Tú, porque el consumo lo genera tu operación, pero el contrato debe fijar el tope y la alerta. Un agente tiene tres costos: licencia de plataforma, consumo del modelo y mantenimiento de quien lo ajusta. Lo sano es que cada uno esté separado, con límite mensual escrito y una regla clara de qué pasa cuando cambia el alcance."
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "2026 Data and Privacy Benchmark Study",
+      "editor": "Cisco",
+      "url": "https://www.cisco.com/c/dam/en_us/about/doing_business/trust-center/docs/cisco-privacy-benchmark-study-2026.pdf",
+      "fecha": "2026-12-31"
+    },
+    {
+      "titulo": "Empresas usan IA, pero 9 de cada 10 contratos no las protege",
+      "editor": "Publimetro México",
+      "url": "https://www.publimetro.com.mx/noticias/2026/03/05/empresas-usan-ia-pero-9-de-cada-10-contratos-no-las-protege/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "titulo": "The calculus of AI sovereignty",
+      "editor": "IBM Institute for Business Value",
+      "url": "https://www.ibm.com/thought-leadership/institute-business-value/en-us/report/ai-sovereignty",
+      "fecha": "2026-12-31"
+    }
+  ],
+  "cta": "power-session",
+  "autor": "Rik Landeros",
+  "aprobadoPor": "Rik Landeros",
+  "imagenes": [
+    {
+      "src": "/blog/contratar-ia-para-empresas-antes-de-firmar/portada.webp",
+      "alt": "Rik Landeros con un contrato gigante en rollo y candado rojo: lo que no queda por escrito no es tuyo.",
+      "ancho": 1536,
+      "alto": 864,
+      "tipo": "portada",
+      "cta": "power-session",
+      "frase": "Lo que no firmas no es tuyo"
+    },
+    {
+      "src": "/blog/contratar-ia-para-empresas-antes-de-firmar/llave.webp",
+      "alt": "Rik Landeros entrega una llave roja gigante: lo que te llevas el día que termina el contrato.",
+      "ancho": 1088,
+      "alto": 1360,
+      "tipo": "figura",
+      "despuesDeH2": 4,
+      "cta": "power-session",
+      "frase": "La salida se firma antes de la entrada"
+    }
+  ],
+  "estudio": {
+    "articulo": "b8edc3d5-3329-4f54-9263-ac1fcd1a7620"
+  }
+}
